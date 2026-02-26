@@ -1,0 +1,21 @@
+h1 {
+    background-color: violet;
+    text-align: center;
+    font-style: italic;
+}
+
+img {
+    width: 30%;
+    display: block;
+    margin: auto;
+    border-radius: 10%;
+}
+
+button {
+    border-radius: 10%;
+    background-color: aqua;
+}
+
+footer {
+    text-align: center;
+}
